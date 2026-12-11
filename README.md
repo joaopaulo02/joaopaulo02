@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm João Paulo <img src="https://cdn3.emoji.gg/emojis/1271-classictv.gif" width="64px" height="64px" alt="ClassicTV"></h1>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFF&size=35&center=true&vCenter=true&width=1000&lines=<+Data+&+AI+Engineer+🎲+/+>;<+Python+Developer+🐍+/+>;<+21y+👱‍♂️+/+>;<+From+Brazil+🇧🇷+/+>;<+Dataholic+💻+/+>;<+Welcome+to+my+profile!+:%29+/+>)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=FFF&size=35&center=true&vCenter=true&width=1000&lines=<+Data+/+AI+Engineer+🎲+/+>;<+Python+Developer+🐍+/+>;<+21y+👱‍♂️+/+>;<+From+Brazil+🇧🇷+/+>;<+Dataholic+💻+/+>;<+Welcome+to+my+profile!+:%29+/+>)](https://git.io/typing-svg)
 
 <div align="center">
 
